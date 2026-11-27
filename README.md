@@ -1,7 +1,7 @@
-# Xudong Liu — Academic Homepage
+# Xudong Liu · 刘旭东
 
-A static website ready for GitHub Pages. To publish it, place these files at the root of a repository named `<GitHub username>.github.io`, then choose **Settings → Pages → Deploy from a branch → main → /(root)**.
+Bilingual academic homepage for [fappydong.github.io](https://fappydong.github.io/).
 
-The papers, authors, education, and honors are based on the supplied personal materials. Publication status has not been confirmed for every paper, so the page does not label individual works as published or accepted. Confirm final status, author order, and citation details before publication.
+Open `index.html` for English or `zh.html` for Chinese. Both editions use the same portrait and stylesheet. The language selector links directly to each page and uses `language.js` to keep the current section in view.
 
-The site has no build step. Publish `index.html`, `styles.css`, and `assets/` together.
+The site is static and requires no build step.
